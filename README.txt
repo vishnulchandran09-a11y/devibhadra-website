@@ -1,12 +1,12 @@
-# Devibhadra Travels website
+DEVIBHADRA TRAVELS WEBSITE UPDATE
 
-Files:
-- index.html — complete website
+Included: updated homepage, shared responsive CSS, three service pages (Trivandrum taxi, airport taxi, Sabarimala taxi), robots.txt, sitemap.xml and CNAME.
 
-To publish free with GitHub Pages:
-1. Create a new public GitHub repository named `devibhadra-website`.
-2. Upload `index.html`.
-3. In Settings → Pages, choose Deploy from branch → main → / (root).
-4. Open the Pages URL to confirm it works.
-5. In GitHub Pages settings, add the custom domain `devibhadra.in`.
-6. In BigRock DNS, point the domain to GitHub Pages using the DNS records shown by GitHub.
+PUBLISHING
+1. Extract this ZIP.
+2. Upload/replace the files and folders in the root of your GitHub repository.
+3. Commit the changes to the branch configured for GitHub Pages.
+4. In GitHub Pages settings, verify the custom domain remains devibhadratravels.in and HTTPS is enabled.
+5. After publishing, submit https://devibhadratravels.in/sitemap.xml in Google Search Console.
+
+The canonical, Open Graph and structured-data URLs use https://devibhadratravels.in/. No prices, guarantees, opening hours, street address or vehicle claims have been invented. Confirm phone/WhatsApp details before publishing.
