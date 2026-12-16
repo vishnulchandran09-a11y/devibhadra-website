@@ -1,7 +1,16 @@
+
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://devibhadratravels.in/</loc></url>
-  <url><loc>https://devibhadratravels.in/taxi-service-trivandrum/</loc></url>
-  <url><loc>https://devibhadratravels.in/trivandrum-airport-taxi/</loc></url>
-  <url><loc>https://devibhadratravels.in/trivandrum-to-sabarimala-taxi/</loc></url>
+  <url>
+    <loc>https://gokeralatoursandholidays.com/</loc>
+  </url>
+  <url>
+    <loc>https://gokeralatoursandholidays.com/taxi-service-trivandrum/</loc>
+  </url>
+  <url>
+    <loc>https://gokeralatoursandholidays.com/trivandrum-airport-taxi/</loc>
+  </url>
+  <url>
+    <loc>https://gokeralatoursandholidays.com/trivandrum-to-sabarimala-taxi/</loc>
+  </url>
 </urlset>
